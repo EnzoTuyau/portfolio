@@ -125,6 +125,11 @@
             gap: 1rem;
         }
 
+        /* Nombre impair de projets : le premier prend toute la largeur */
+        .projects-grid .project-link:first-child:nth-last-child(odd) {
+            grid-column: 1 / -1;
+        }
+
         /* Vidéo verticale (YouTube Short) */
         .video-short {
             display: block;
@@ -255,6 +260,11 @@
             <h2>Mes Projets</h2>
 
             <div class="projects-grid">
+                <a href="#formula-sae" class="project-link">
+                    <h4>Formula SAE Concordia: Assemblage du châssis</h4>
+                    <p>Développement, organisation et assemblage de pièces sur le châssis d'une voiture de course dans SolidWorks.</p>
+                </a>
+
                 <a href="#tensor-build" class="project-link">
                     <h4>Projet d'intégration au cégep de Bois-de-Boulogne: Tensor Build</h4>
                     <p>Implémentation de concepts physiques pour créer un simulateur de résistance des matériaux.</p>
@@ -281,9 +291,28 @@
             </div>
         </div>
 
+        <!-- PROJET : FORMULA SAE -->
+        <div class="card project" id="formula-sae">
+            <span class="project-tab">Projet 1</span>
+            <h3>Formula SAE Concordia: Assemblage du châssis sur SolidWorks</h3>
+            <p>Au sein de l'équipe Formula SAE de l'Université Concordia, j'ai développé, organisé et assemblé les pièces qui se fixent au châssis tubulaire de la voiture: supports, inserts soudés et panneaux. Tout le travail a été réalisé dans SolidWorks.</p>
+
+            <div class="grid-1">
+                <img src="img/formulaSAE.png" alt="Modèle SolidWorks du châssis Formula SAE">
+            </div>
+
+            <h4>Compétences techniques apprises lors du projet: Formula SAE</h4>
+            <ul>
+                <li>Assemblage SolidWorks: positionner avec précision de nombreuses pièces sur un châssis tubulaire</li>
+                <li>Développement de pièces: supports, inserts et panneaux adaptés à la géométrie des tubes</li>
+                <li>Intégration des systèmes: prévoir les points de fixation du pédalier, de la direction, de la batterie, du différentiel et des ceintures</li>
+                <li>Organisation d'un grand assemblage: classer les pièces par dossiers et tenir à jour la nomenclature (BOM)</li>
+            </ul>
+        </div>
+
         <!-- PROJET : TENSOR BUILD -->
         <div class="card project" id="tensor-build">
-            <span class="project-tab">Projet 1</span>
+            <span class="project-tab">Projet 2</span>
             <h3>Projet d'intégration cégep: Tensor Build</h3>
             <p style="color: #4a5a6a; font-size: 0.9rem; font-weight: 600;">En collaboration avec Bogdan Mihai Dima et
                 Mikaël Kortbaoui</p>
@@ -390,7 +419,7 @@
 
         <!-- PROJET : HACKATHON FPI -->
         <div class="card project" id="reit">
-            <span class="project-tab">Projet 2</span>
+            <span class="project-tab">Projet 3</span>
             <h3>Hackathon Investech: Outil de recherche de FPI canadiens</h3>
             <p style="color: #4a5a6a; font-size: 0.9rem; font-weight: 600;">En collaboration avec Amine Lefouili</p>
             <p style="margin-top: 1rem;">En 6 heures, nous avons conçu un outil qui aide un investisseur à comparer des fonds de placement immobilier (FPI) canadiens. L'utilisateur choisit des fonds, des agents IA vont chercher leurs résultats trimestriels sur le web, puis l'outil les classe selon six indicateurs financiers.</p>
@@ -445,7 +474,7 @@
 
         <!-- PROJET : ARDUINO -->
         <div class="card project" id="arduino">
-            <span class="project-tab">Projet 3</span>
+            <span class="project-tab">Projet 4</span>
             <h3>Projet Arduino: Contrôle d'un servomoteur par joystick</h3>
             <p>Un joystick contrôle l'angle du servomoteur, de 0° à 180°, ainsi que sa vitesse de rotation. Code et câblage appris en environ 1 heure.</p>
 
@@ -468,7 +497,7 @@
 
         <!-- PROJET : MAQUETTE -->
         <div class="card project" id="maquette">
-            <span class="project-tab">Projet 4</span>
+            <span class="project-tab">Projet 5</span>
             <h3>Maquette de la Maison Farnsworth de Mies Van Der Rohe</h3>
 
             <div class="grid-3">
@@ -516,6 +545,17 @@
             "Projet 2": "Project 2",
             "Projet 3": "Project 3",
             "Projet 4": "Project 4",
+            "Projet 5": "Project 5",
+
+            "Formula SAE Concordia: Assemblage du châssis": "Concordia Formula SAE: Chassis Assembly",
+            "Développement, organisation et assemblage de pièces sur le châssis d'une voiture de course dans SolidWorks.": "Developing, organizing and assembling parts on a race car chassis in SolidWorks.",
+            "Formula SAE Concordia: Assemblage du châssis sur SolidWorks": "Concordia Formula SAE: Chassis Assembly in SolidWorks",
+            "Au sein de l'équipe Formula SAE de l'Université Concordia, j'ai développé, organisé et assemblé les pièces qui se fixent au châssis tubulaire de la voiture: supports, inserts soudés et panneaux. Tout le travail a été réalisé dans SolidWorks.": "As part of Concordia University's Formula SAE team, I developed, organized and assembled the parts that attach to the car's tubular chassis: mounts, welded inserts and panels. All of the work was done in SolidWorks.",
+            "Compétences techniques apprises lors du projet: Formula SAE": "Technical Skills Learned During the Project: Formula SAE",
+            "Assemblage SolidWorks: positionner avec précision de nombreuses pièces sur un châssis tubulaire": "SolidWorks assembly: accurately positioning many parts on a tubular chassis",
+            "Développement de pièces: supports, inserts et panneaux adaptés à la géométrie des tubes": "Part development: mounts, inserts and panels adapted to the tube geometry",
+            "Intégration des systèmes: prévoir les points de fixation du pédalier, de la direction, de la batterie, du différentiel et des ceintures": "Systems integration: planning the mounting points for the pedals, steering, battery, differential and seatbelts",
+            "Organisation d'un grand assemblage: classer les pièces par dossiers et tenir à jour la nomenclature (BOM)": "Organizing a large assembly: sorting parts into folders and keeping the bill of materials (BOM) up to date",
 
             "Arduino: Servomoteur contrôlé par joystick": "Arduino: Joystick-Controlled Servo",
             "Petit montage électronique pour contrôler l'angle et la vitesse d'un servomoteur.": "Small electronics build to control the angle and speed of a servo motor.",
