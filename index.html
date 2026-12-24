@@ -134,8 +134,41 @@
             background: rgba(46, 95, 163, 0.18);
         }
 
-        .card[id] {
+        .project {
+            position: relative;
+            margin-top: 4rem;
+            border-left: 4px solid #2e5fa3;
             scroll-margin-top: 1.5rem;
+        }
+
+        /* Étiquette qui dépasse à gauche de la colonne */
+        .project-tab {
+            position: absolute;
+            top: 2.5rem;
+            right: 100%;
+            padding: 0.7rem 1.2rem;
+            font-weight: 700;
+            white-space: nowrap;
+            color: #fff;
+            background: #2e5fa3;
+            border-radius: 10px 0 0 10px;
+            box-shadow: 0 4px 20px rgba(20, 50, 100, 0.25);
+        }
+
+        /* Écran étroit : l'étiquette passe au-dessus du projet */
+        @media (max-width: 800px) {
+            .project {
+                scroll-margin-top: 4rem;
+            }
+
+            .project-tab {
+                top: auto;
+                right: auto;
+                bottom: 100%;
+                left: 1rem;
+                padding: 0.4rem 1rem;
+                border-radius: 10px 10px 0 0;
+            }
         }
 
         @media (prefers-reduced-motion: no-preference) {
@@ -204,6 +237,11 @@
             <h2>Mes Projets</h2>
 
             <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                <a href="#tensor-build" class="project-link">
+                    <h4>Projet d'intégration au cégep de Bois-de-Boulogne: Tensor Build</h4>
+                    <p>Implémentation de concepts physiques pour créer un simulateur de résistance des matériaux.</p>
+                </a>
+
                 <a href="#maquette" class="project-link">
                     <h4>Réalisation d'une maquette</h4>
                     <ul>
@@ -212,38 +250,12 @@
                         <li>Réalisation de la maquette 3D en fome-core</li>
                     </ul>
                 </a>
-
-                <a href="#tensor-build" class="project-link">
-                    <h4>Projet d'intégration au cégep de Bois-de-Boulogne: Tensor Build</h4>
-                    <p>Implémentation de concepts physiques pour créer un simulateur de résistance des matériaux.</p>
-                </a>
             </div>
-        </div>
-
-        <!-- PROJET : MAQUETTE -->
-        <div class="card" id="maquette">
-            <h3>Maquette de la Maison Farnsworth de Mies Van Der Rohe</h3>
-
-            <div class="grid-3">
-                <img src="img/Maquette1.jpeg">
-                <img src="img/Maquette2.jpeg">
-                <img src="img/Maquette3.jpeg">
-            </div>
-
-            <h4 style="margin-top: 1rem;">Compétences techniques apprises lors du projet: Maquette de la Maison
-                Farnsworth</h4>
-
-            <ul>
-                <li>Pensée spatiale et modélisation: Passer d'un plan 2D à un objet 3D, transférable au CAD</li>
-                <li>Comportement structurel: La Maison Farnsworth repose entièrement sur huit colonnes d'acier et un
-                    plancher suspendu, sans murs porteurs.</li>
-                <li>Tolérance, précision de fabrication et écarts dimensionnels</li>
-                <li>Lecture et interprétation de plans techniques</li>
-            </ul>
         </div>
 
         <!-- PROJET : TENSOR BUILD -->
-        <div class="card" id="tensor-build">
+        <div class="card project" id="tensor-build">
+            <span class="project-tab">Projet 1</span>
             <h3>Projet d'intégration cégep: Tensor Build</h3>
             <p style="color: #4a5a6a; font-size: 0.9rem; font-weight: 600;">En collaboration avec Bogdan Mihai Dima et
                 Mikaël Kortbaoui</p>
@@ -348,6 +360,29 @@
             </div>
         </div>
 
+        <!-- PROJET : MAQUETTE -->
+        <div class="card project" id="maquette">
+            <span class="project-tab">Projet 2</span>
+            <h3>Maquette de la Maison Farnsworth de Mies Van Der Rohe</h3>
+
+            <div class="grid-3">
+                <img src="img/Maquette1.jpeg">
+                <img src="img/Maquette2.jpeg">
+                <img src="img/Maquette3.jpeg">
+            </div>
+
+            <h4 style="margin-top: 1rem;">Compétences techniques apprises lors du projet: Maquette de la Maison
+                Farnsworth</h4>
+
+            <ul>
+                <li>Pensée spatiale et modélisation: Passer d'un plan 2D à un objet 3D, transférable au CAD</li>
+                <li>Comportement structurel: La Maison Farnsworth repose entièrement sur huit colonnes d'acier et un
+                    plancher suspendu, sans murs porteurs.</li>
+                <li>Tolérance, précision de fabrication et écarts dimensionnels</li>
+                <li>Lecture et interprétation de plans techniques</li>
+            </ul>
+        </div>
+
     </div>
 
     <!-- TRADUCTION FR / EN -->
@@ -368,6 +403,9 @@
             "Réalisation de la maquette 3D en fome-core": "Built the 3D model out of foam core",
             "Projet d'intégration au cégep de Bois-de-Boulogne: Tensor Build": "Capstone Project at Cégep de Bois-de-Boulogne: Tensor Build",
             "Implémentation de concepts physiques pour créer un simulateur de résistance des matériaux.": "Applied physics concepts to create a strength-of-materials simulator.",
+
+            "Projet 1": "Project 1",
+            "Projet 2": "Project 2",
 
             "Maquette de la Maison Farnsworth de Mies Van Der Rohe": "Scale Model of Mies van der Rohe's Farnsworth House",
             "Compétences techniques apprises lors du projet: Maquette de la Maison Farnsworth": "Technical Skills Learned During the Project: Farnsworth House Model",
