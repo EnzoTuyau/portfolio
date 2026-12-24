@@ -64,6 +64,12 @@
             color: #0d1f3c;
         }
 
+        h5 {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: #3a4a5c;
+        }
+
         p,
         li {
             color: #0d1f3c;
@@ -74,6 +80,14 @@
         li {
             color: #3a4a5c;
             line-height: 1.7;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #1f3864;
+            line-height: normal;
+            margin: 1.2rem 0;
         }
 
         .grid-3 {
@@ -137,9 +151,9 @@
         <!-- EN-TÊTE -->
         <div class="card">
             <h1>Enzo Ibrahim</h1>
-            <h3>
+            <p class="subtitle">
                 Étudiant — Université Concordia | Passionné de mécanique automobile
-            </h3>
+            </p>
             <p>
                 Email: ibrahimenzo11@gmail.com &nbsp;&nbsp;
                 <a href="https://www.linkedin.com/in/enzo-ibrahim-2bb1a13b4" target="_blank"
@@ -185,7 +199,7 @@
 
         <!-- MAQUETTE IMAGES -->
         <div class="card">
-            <h4>Maquette de la Maison Farnsworth de Mies Van Der Rohe</h4>
+            <h3>Maquette de la Maison Farnsworth de Mies Van Der Rohe</h3>
 
             <div class="grid-3">
                 <img src="img/Maquette1.jpeg">
@@ -207,10 +221,10 @@
 
         <!-- TENSOR BUILD IMAGES -->
         <div class="card">
-            <h4>Projet d'intégration cégep: Tensor Build</h4>
-            <h3 style="color: #4a5a6a; font-size: 0.9rem; font-weight: 600;">En collaboration avec Bogdan Mihai Dima et
-                Mikaël Kortbaoui</h3>
-            <h3 style="color: #1a3a6b; font-size: 1.5rem; font-weight: 600; margin-top: 1rem;">Gallerie</h3>
+            <h3>Projet d'intégration cégep: Tensor Build</h3>
+            <p style="color: #4a5a6a; font-size: 0.9rem; font-weight: 600;">En collaboration avec Bogdan Mihai Dima et
+                Mikaël Kortbaoui</p>
+            <h4>Gallerie</h4>
 
             <div class="grid-1">
                 <img src="img/photoMasse.png">
@@ -221,21 +235,21 @@
 
         <!-- VIDEOS -->
         <div class="card">
-            <h3>Vidéos de démonstration</h3>
+            <h4>Vidéos de démonstration</h4>
 
-            <h4>Simulateur de contraintes 2D</h4>
+            <h5>Simulateur de contraintes 2D</h5>
             <iframe src="https://www.youtube.com/embed/gcii7RJNnuk" allowfullscreen></iframe>
 
-            <h4 style="margin-top: 3rem;">Démonstration de la caméra en 3D</h4>
+            <h5 style="margin-top: 3rem;">Démonstration de la caméra en 3D</h5>
             <iframe src="https://www.youtube.com/embed/0fqtiKZkj88" allowfullscreen></iframe>
 
-            <h4 style="margin-top: 3rem;">Simulateur de contraintes 3D</h4>
+            <h5 style="margin-top: 3rem;">Simulateur de contraintes 3D</h5>
             <iframe src="https://www.youtube.com/embed/kG5-4-kWp6U" allowfullscreen></iframe>
         </div>
 
         <!-- COMPÉTENCES TENSOR BUILD -->
         <div class="card">
-            <h4>Compétences techniques apprises lors du projet: Tensor Build</h4>
+            <h2>Compétences techniques apprises lors du projet: Tensor Build</h2>
 
             <p
                 style="font-size: 12px; font-weight: 600; color: #2e5fa3; text-transform: uppercase; letter-spacing: 0.06em; margin: 1.5rem 0 0.5rem;">
@@ -322,7 +336,7 @@
         // Clé = texte français exact de la page, valeur = traduction anglaise.
         // Si un texte français change dans le HTML, mettre à jour sa clé ici.
         const EN = {
-            "Étudiant — Université Concordia  | Passionné de mécanique automobile": "Student — Université Concordia | Passionate about automotive mechanics",
+            "Étudiant — Université Concordia | Passionné de mécanique automobile": "Student — Université Concordia | Passionate about automotive mechanics",
 
             "Compétences techniques": "Technical Skills",
             "Langages de Programmation :": "Programming Languages:",
