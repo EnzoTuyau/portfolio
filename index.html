@@ -119,6 +119,31 @@
             height: 500px;
         }
 
+        .project-link {
+            display: block;
+            background: rgba(46, 95, 163, 0.07);
+            border-radius: 10px;
+            padding: 1.2rem;
+            border-left: 4px solid #2e5fa3;
+            text-decoration: none;
+            transition: background 0.2s;
+        }
+
+        .project-link:hover,
+        .project-link:focus-visible {
+            background: rgba(46, 95, 163, 0.18);
+        }
+
+        .card[id] {
+            scroll-margin-top: 1.5rem;
+        }
+
+        @media (prefers-reduced-motion: no-preference) {
+            html {
+                scroll-behavior: smooth;
+            }
+        }
+
         .lang-btn {
             position: fixed;
             top: 1rem;
@@ -179,26 +204,24 @@
             <h2>Mes Projets</h2>
 
             <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
-                <div
-                    style="background: rgba(46,95,163,0.07); border-radius: 10px; padding: 1.2rem; border-left: 4px solid #2e5fa3;">
+                <a href="#maquette" class="project-link">
                     <h4>Réalisation d'une maquette</h4>
                     <ul>
                         <li>Conversion de mesures des plans de la Maison Farnsworth de Mies Van Der Rohe pour une
                             échelle à correspondance 1 : 100.</li>
                         <li>Réalisation de la maquette 3D en fome-core</li>
                     </ul>
-                </div>
+                </a>
 
-                <div
-                    style="background: rgba(46,95,163,0.07); border-radius: 10px; padding: 1.2rem; border-left: 4px solid #2e5fa3;">
+                <a href="#tensor-build" class="project-link">
                     <h4>Projet d'intégration au cégep de Bois-de-Boulogne: Tensor Build</h4>
                     <p>Implémentation de concepts physiques pour créer un simulateur de résistance des matériaux.</p>
-                </div>
+                </a>
             </div>
         </div>
 
-        <!-- MAQUETTE IMAGES -->
-        <div class="card">
+        <!-- PROJET : MAQUETTE -->
+        <div class="card" id="maquette">
             <h3>Maquette de la Maison Farnsworth de Mies Van Der Rohe</h3>
 
             <div class="grid-3">
@@ -219,8 +242,8 @@
             </ul>
         </div>
 
-        <!-- TENSOR BUILD IMAGES -->
-        <div class="card">
+        <!-- PROJET : TENSOR BUILD -->
+        <div class="card" id="tensor-build">
             <h3>Projet d'intégration cégep: Tensor Build</h3>
             <p style="color: #4a5a6a; font-size: 0.9rem; font-weight: 600;">En collaboration avec Bogdan Mihai Dima et
                 Mikaël Kortbaoui</p>
@@ -231,11 +254,9 @@
                 <img src="img/contraintesCylindrePoutre.png">
                 <img src="img/exempleConstruction.png">
             </div>
-        </div>
 
-        <!-- VIDEOS -->
-        <div class="card">
-            <h4>Vidéos de démonstration</h4>
+            <!-- Vidéos -->
+            <h4 style="margin-top: 3rem;">Vidéos de démonstration</h4>
 
             <h5>Simulateur de contraintes 2D</h5>
             <iframe src="https://www.youtube.com/embed/gcii7RJNnuk" allowfullscreen></iframe>
@@ -245,11 +266,9 @@
 
             <h5 style="margin-top: 3rem;">Simulateur de contraintes 3D</h5>
             <iframe src="https://www.youtube.com/embed/kG5-4-kWp6U" allowfullscreen></iframe>
-        </div>
 
-        <!-- COMPÉTENCES TENSOR BUILD -->
-        <div class="card">
-            <h2>Compétences techniques apprises lors du projet: Tensor Build</h2>
+            <!-- Compétences -->
+            <h2 style="margin-top: 3rem;">Compétences techniques apprises lors du projet: Tensor Build</h2>
 
             <p
                 style="font-size: 12px; font-weight: 600; color: #2e5fa3; text-transform: uppercase; letter-spacing: 0.06em; margin: 1.5rem 0 0.5rem;">
