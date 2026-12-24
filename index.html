@@ -104,10 +104,33 @@
             width: 100%;
             height: 500px;
         }
+
+        .lang-btn {
+            position: fixed;
+            top: 1rem;
+            right: 1rem;
+            z-index: 10;
+            padding: 0.5rem 0.8rem;
+            font-family: inherit;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: #fff;
+            background: #2e5fa3;
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 4px 30px rgba(20, 50, 100, 0.2);
+            cursor: pointer;
+        }
+
+        .lang-btn:hover {
+            background: #1f3864;
+        }
     </style>
 </head>
 
 <body>
+
+    <button id="lang-btn" class="lang-btn" type="button">EN</button>
 
     <div class="container">
 
@@ -293,6 +316,92 @@
         </div>
 
     </div>
+
+    <!-- TRADUCTION FR / EN -->
+    <script>
+        // Clé = texte français exact de la page, valeur = traduction anglaise.
+        // Si un texte français change dans le HTML, mettre à jour sa clé ici.
+        const EN = {
+            "Étudiant — Collège de Bois-de-Boulogne | Passionné de mécanique automobile": "Student — Collège de Bois-de-Boulogne | Passionate about automotive mechanics",
+
+            "Compétences techniques": "Technical Skills",
+            "Langages de Programmation :": "Programming Languages:",
+            "Outils technologiques :": "Software Tools:",
+            "Réalisation de plans et maquettes": "Drafting plans and building scale models",
+
+            "Mes Projets": "My Projects",
+            "Réalisation d'une maquette": "Building a Scale Model",
+            "Conversion de mesures des plans de la Maison Farnsworth de Mies Van Der Rohe pour une échelle à correspondance 1 : 100.": "Converted measurements from the plans of Mies van der Rohe's Farnsworth House to a 1:100 scale.",
+            "Réalisation de la maquette 3D en fome-core": "Built the 3D model out of foam core",
+            "Projet d'intégration au cégep de Bois-de-Boulogne: Tensor Build": "Capstone Project at Cégep de Bois-de-Boulogne: Tensor Build",
+            "Implémentation de concepts physiques pour créer un simulateur de résistance des matériaux.": "Applied physics concepts to create a strength-of-materials simulator.",
+
+            "Maquette de la Maison Farnsworth de Mies Van Der Rohe": "Scale Model of Mies van der Rohe's Farnsworth House",
+            "Compétences techniques apprises lors du projet: Maquette de la Maison Farnsworth": "Technical Skills Learned During the Project: Farnsworth House Model",
+            "Pensée spatiale et modélisation: Passer d'un plan 2D à un objet 3D, transférable au CAD": "Spatial thinking and modelling: Going from a 2D plan to a 3D object, transferable to CAD",
+            "Comportement structurel: La Maison Farnsworth repose entièrement sur huit colonnes d'acier et un plancher suspendu, sans murs porteurs.": "Structural behaviour: The Farnsworth House rests entirely on eight steel columns and a suspended floor, with no load-bearing walls.",
+            "Tolérance, précision de fabrication et écarts dimensionnels": "Tolerances, fabrication precision and dimensional deviations",
+            "Lecture et interprétation de plans techniques": "Reading and interpreting technical drawings",
+
+            "Projet d'intégration cégep: Tensor Build": "Cégep Capstone Project: Tensor Build",
+            "En collaboration avec Bogdan Mihai Dima et Mikaël Kortbaoui": "In collaboration with Bogdan Mihai Dima and Mikaël Kortbaoui",
+            "Gallerie": "Gallery",
+
+            "Vidéos de démonstration": "Demo Videos",
+            "Simulateur de contraintes 2D": "2D Stress Simulator",
+            "Démonstration de la caméra en 3D": "3D Camera Demo",
+            "Simulateur de contraintes 3D": "3D Stress Simulator",
+
+            "Compétences techniques apprises lors du projet: Tensor Build": "Technical Skills Learned During the Project: Tensor Build",
+            "Génie & sciences appliquées": "Engineering & applied sciences",
+            "Analyse tensorielle des contraintes": "Stress tensor analysis",
+            "Modélisation des états de contrainte 3D et calcul des contraintes principales.": "Modelling 3D stress states and computing principal stresses.",
+            "Simulation numérique": "Numerical simulation",
+            "Implémentation d'algorithmes de résolution pour simuler des champs de contraintes sur des géométries 2D et 3D.": "Implementing solver algorithms to simulate stress fields on 2D and 3D geometries.",
+            "Critères de défaillance": "Failure criteria",
+            "Application des concepts de résistances et de ruptures pour identifier les zones critiques d'un matériau sous charge.": "Applying strength and fracture concepts to identify the critical zones of a material under load.",
+
+            "Programmation & architecture logicielle": "Programming & software architecture",
+            "Détection et cartographie des collisions": "Collision detection and mapping",
+            "Construction d'un tableau localisant toutes les collisions entre formes, représentées sous forme de plans de dégradation progressif selon la profondeur de pénétration de l'objet en collision.": "Building a table that locates every collision between shapes, represented as progressive gradient planes based on the penetration depth of the colliding object.",
+            "Rendu 3D avec PyVista": "3D rendering with PyVista",
+            "Implémentation d'une caméra 3D et rendu des champs de contraintes via la bibliothèque graphique PyVista.": "Implementing a 3D camera and rendering stress fields with the PyVista graphics library.",
+            "Visualisation des contraintes": "Stress visualization",
+            "Génération de cartes de chaleur et de représentations vectorielles pour interpréter les résultats de simulation.": "Generating heat maps and vector representations to interpret simulation results.",
+
+            "Collaboration & gestion de projet": "Collaboration & project management",
+            "Co-développement à 3": "Co-development in a team of 3",
+            "Division du travail entre le moteur physique, l'interface et la validation, avec intégration continue des modules.": "Splitting the work between the physics engine, the interface and validation, with continuous integration of modules.",
+            "Gestion de code collaboratif": "Collaborative code management",
+            "Utilisation de Git pour coordonner les contributions, résoudre les conflits et maintenir l'historique du projet.": "Using Git to coordinate contributions, resolve conflicts and maintain the project history.",
+            "Travail d'équipe au cœur du projet": "Teamwork at the heart of the project",
+            "Développement mené en étroite collaboration, avec des révisions croisées du code et des décisions de conception prises collectivement entre les trois coéquipiers.": "Development carried out in close collaboration, with peer code reviews and design decisions made collectively by the three teammates."
+        };
+
+        const langBtn = document.getElementById('lang-btn');
+        const textes = [];
+        const walker = document.createTreeWalker(document.querySelector('.container'), NodeFilter.SHOW_TEXT);
+        while (walker.nextNode()) {
+            const node = walker.currentNode;
+            const en = EN[node.textContent.replace(/\s+/g, ' ').trim()];
+            if (en) textes.push({ node, fr: node.textContent, en });
+        }
+
+        function setLang(lang) {
+            textes.forEach(t => t.node.textContent = t[lang]);
+            document.documentElement.lang = lang;
+            langBtn.textContent = lang === 'fr' ? 'EN' : 'FR';
+            langBtn.lang = lang === 'fr' ? 'en' : 'fr';
+            langBtn.setAttribute('aria-label', lang === 'fr' ? 'Switch to English' : 'Passer au français');
+            try { localStorage.setItem('lang', lang); } catch (e) { }
+        }
+
+        langBtn.addEventListener('click', () => setLang(document.documentElement.lang === 'fr' ? 'en' : 'fr'));
+
+        let saved = null;
+        try { saved = localStorage.getItem('lang'); } catch (e) { }
+        setLang(saved === 'en' ? 'en' : 'fr');
+    </script>
 
 </body>
 
