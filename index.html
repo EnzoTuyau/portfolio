@@ -225,6 +225,7 @@
         <div class="card">
             <h2>Compétences techniques</h2>
             <p>
+                <strong style="color: #2e5fa3;">Logiciels de CAO :</strong> SolidWorks, <span>AutoCAD (débutant)</span><br>
                 <strong style="color: #2e5fa3;">Langages de Programmation :</strong> Python, Java, HTML, CSS, C++<br>
                 <strong style="color: #2e5fa3;">Outils technologiques :</strong> Git, Excel, Word, PowerPoint,
                 Streamlit, LucidChart<br>
@@ -236,10 +237,15 @@
         <div class="card">
             <h2>Mes Projets</h2>
 
-            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
                 <a href="#tensor-build" class="project-link">
                     <h4>Projet d'intégration au cégep de Bois-de-Boulogne: Tensor Build</h4>
                     <p>Implémentation de concepts physiques pour créer un simulateur de résistance des matériaux.</p>
+                </a>
+
+                <a href="#reit" class="project-link">
+                    <h4>Hackathon Investech: Recherche de FPI par agents IA</h4>
+                    <p>Outil d'analyse de fonds immobiliers canadiens propulsé par des agents IA, développé en 6 heures.</p>
                 </a>
 
                 <a href="#maquette" class="project-link">
@@ -360,9 +366,64 @@
             </div>
         </div>
 
+        <!-- PROJET : HACKATHON FPI -->
+        <div class="card project" id="reit">
+            <span class="project-tab">Projet 2</span>
+            <h3>Hackathon Investech: Outil de recherche de FPI canadiens</h3>
+            <p style="color: #4a5a6a; font-size: 0.9rem; font-weight: 600;">En collaboration avec Amine Lefouili</p>
+            <p style="margin-top: 1rem;">En 6 heures, nous avons conçu un outil qui aide un investisseur à comparer des fonds de placement immobilier (FPI) canadiens. L'utilisateur choisit des fonds, des agents IA vont chercher leurs résultats trimestriels sur le web, puis l'outil les classe selon six indicateurs financiers.</p>
+            <p style="margin-top: 0.5rem;">
+                <a href="https://luma.com/ddnixyhe" target="_blank" rel="noopener"
+                    style="color: #2e5fa3; font-weight: 600;">Voir l'événement: Trimestre Q4 · Investech Hackathon</a>
+            </p>
+
+            <h4 style="margin-top: 2rem;">Vidéo de démonstration</h4>
+            <iframe src="https://www.youtube.com/embed/r5kDvBfQBho" allowfullscreen></iframe>
+
+            <h4 style="margin-top: 2rem;">Compétences techniques apprises lors du projet: Hackathon Investech</h4>
+
+            <p
+                style="font-size: 12px; font-weight: 600; color: #2e5fa3; text-transform: uppercase; letter-spacing: 0.06em; margin: 1.5rem 0 0.5rem;">
+                IA & automatisation</p>
+            <hr style="border: none; border-top: 1px solid rgba(100,150,200,0.3); margin: 0 0 1rem;">
+            <div class="grid-3">
+                <div>
+                    <p style="font-size: 13px; font-weight: 600; color: #0d1f3c; margin-bottom: 4px;">Agents IA de navigation web</p>
+                    <p style="font-size: 13px;">Lancement d'agents sur la plateforme Deck pour trouver les plus récents résultats trimestriels de chaque FPI.</p>
+                </div>
+                <div>
+                    <p style="font-size: 13px; font-weight: 600; color: #0d1f3c; margin-bottom: 4px;">Extraction de données structurées</p>
+                    <p style="font-size: 13px;">Transformation de communiqués financiers en indicateurs comparables: ratio de distribution, endettement, occupation et croissance du RNE.</p>
+                </div>
+                <div>
+                    <p style="font-size: 13px; font-weight: 600; color: #0d1f3c; margin-bottom: 4px;">Fiabilité des réponses de l'IA</p>
+                    <p style="font-size: 13px;">Source affichée pour chaque résultat, et valeur laissée vide plutôt qu'inventée lorsqu'un chiffre est introuvable.</p>
+                </div>
+            </div>
+
+            <p
+                style="font-size: 12px; font-weight: 600; color: #2e5fa3; text-transform: uppercase; letter-spacing: 0.06em; margin: 1.5rem 0 0.5rem;">
+                Développement en 6 heures</p>
+            <hr style="border: none; border-top: 1px solid rgba(100,150,200,0.3); margin: 0 0 1rem;">
+            <div class="grid-3">
+                <div>
+                    <p style="font-size: 13px; font-weight: 600; color: #0d1f3c; margin-bottom: 4px;">Développement assisté par IA</p>
+                    <p style="font-size: 13px;">Utilisation de l'IA pour accélérer le passage de l'idée à un prototype fonctionnel.</p>
+                </div>
+                <div>
+                    <p style="font-size: 13px; font-weight: 600; color: #0d1f3c; margin-bottom: 4px;">Priorisation sous pression</p>
+                    <p style="font-size: 13px;">Concentration sur l'essentiel: sélectionner, évaluer et classer les FPI, avec une démo prête à temps.</p>
+                </div>
+                <div>
+                    <p style="font-size: 13px; font-weight: 600; color: #0d1f3c; margin-bottom: 4px;">Classement et aide à la décision</p>
+                    <p style="font-size: 13px;">Score basé sur le rang moyen des indicateurs disponibles, affiché à côté du portefeuille existant.</p>
+                </div>
+            </div>
+        </div>
+
         <!-- PROJET : MAQUETTE -->
         <div class="card project" id="maquette">
-            <span class="project-tab">Projet 2</span>
+            <span class="project-tab">Projet 3</span>
             <h3>Maquette de la Maison Farnsworth de Mies Van Der Rohe</h3>
 
             <div class="grid-3">
@@ -393,6 +454,8 @@
             "Étudiant — Université Concordia | Passionné de mécanique automobile": "Student — Concordia University | Passionate about automotive mechanics",
 
             "Compétences techniques": "Technical Skills",
+            "Logiciels de CAO :": "CAD Software:",
+            "AutoCAD (débutant)": "AutoCAD (Beginner)",
             "Langages de Programmation :": "Programming Languages:",
             "Outils technologiques :": "Software Tools:",
             "Réalisation de plans et maquettes": "Drafting plans and building scale models",
@@ -406,6 +469,30 @@
 
             "Projet 1": "Project 1",
             "Projet 2": "Project 2",
+            "Projet 3": "Project 3",
+
+            "Hackathon Investech: Recherche de FPI par agents IA": "Investech Hackathon: AI-Agent REIT Research",
+            "Outil d'analyse de fonds immobiliers canadiens propulsé par des agents IA, développé en 6 heures.": "AI-agent-powered tool for analyzing Canadian real estate funds, built in 6 hours.",
+            "Hackathon Investech: Outil de recherche de FPI canadiens": "Investech Hackathon: Canadian REIT Research Tool",
+            "En collaboration avec Amine Lefouili": "In collaboration with Amine Lefouili",
+            "En 6 heures, nous avons conçu un outil qui aide un investisseur à comparer des fonds de placement immobilier (FPI) canadiens. L'utilisateur choisit des fonds, des agents IA vont chercher leurs résultats trimestriels sur le web, puis l'outil les classe selon six indicateurs financiers.": "In 6 hours, we built a tool that helps an investor compare Canadian real estate investment trusts (REITs). The user picks funds, AI agents search the web for their quarterly results, and the tool ranks them on six financial metrics.",
+            "Voir l'événement: Trimestre Q4 · Investech Hackathon": "View the event: Trimestre Q4 · Investech Hackathon",
+            "Vidéo de démonstration": "Demo Video",
+            "Compétences techniques apprises lors du projet: Hackathon Investech": "Technical Skills Learned During the Project: Investech Hackathon",
+            "IA & automatisation": "AI & automation",
+            "Agents IA de navigation web": "AI web-browsing agents",
+            "Lancement d'agents sur la plateforme Deck pour trouver les plus récents résultats trimestriels de chaque FPI.": "Launching agents on the Deck platform to find each REIT's latest quarterly results.",
+            "Extraction de données structurées": "Structured data extraction",
+            "Transformation de communiqués financiers en indicateurs comparables: ratio de distribution, endettement, occupation et croissance du RNE.": "Turning financial releases into comparable metrics: payout ratio, debt, occupancy and NOI growth.",
+            "Fiabilité des réponses de l'IA": "Reliability of AI output",
+            "Source affichée pour chaque résultat, et valeur laissée vide plutôt qu'inventée lorsqu'un chiffre est introuvable.": "A source shown for each result, and values left blank rather than made up when a figure can't be found.",
+            "Développement en 6 heures": "Building in 6 hours",
+            "Développement assisté par IA": "AI-assisted development",
+            "Utilisation de l'IA pour accélérer le passage de l'idée à un prototype fonctionnel.": "Using AI to move faster from an idea to a working prototype.",
+            "Priorisation sous pression": "Prioritizing under pressure",
+            "Concentration sur l'essentiel: sélectionner, évaluer et classer les FPI, avec une démo prête à temps.": "Focusing on the essentials: selecting, evaluating and ranking REITs, with a demo ready on time.",
+            "Classement et aide à la décision": "Ranking and decision support",
+            "Score basé sur le rang moyen des indicateurs disponibles, affiché à côté du portefeuille existant.": "Score based on the average rank of the available metrics, shown next to the existing portfolio.",
 
             "Maquette de la Maison Farnsworth de Mies Van Der Rohe": "Scale Model of Mies van der Rohe's Farnsworth House",
             "Compétences techniques apprises lors du projet: Maquette de la Maison Farnsworth": "Technical Skills Learned During the Project: Farnsworth House Model",
