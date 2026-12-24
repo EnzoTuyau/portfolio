@@ -119,6 +119,20 @@
             height: 500px;
         }
 
+        .projects-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        /* Vidéo verticale (YouTube Short) */
+        .video-short {
+            display: block;
+            max-width: 320px;
+            height: auto;
+            aspect-ratio: 9 / 16;
+        }
+
         .project-link {
             display: block;
             background: rgba(46, 95, 163, 0.07);
@@ -157,6 +171,10 @@
 
         /* Écran étroit : l'étiquette passe au-dessus du projet */
         @media (max-width: 800px) {
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+
             .project {
                 scroll-margin-top: 4rem;
             }
@@ -236,7 +254,7 @@
         <div class="card">
             <h2>Mes Projets</h2>
 
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
+            <div class="projects-grid">
                 <a href="#tensor-build" class="project-link">
                     <h4>Projet d'intégration au cégep de Bois-de-Boulogne: Tensor Build</h4>
                     <p>Implémentation de concepts physiques pour créer un simulateur de résistance des matériaux.</p>
@@ -245,6 +263,11 @@
                 <a href="#reit" class="project-link">
                     <h4>Hackathon Investech: Recherche de FPI par agents IA</h4>
                     <p>Outil d'analyse de fonds immobiliers canadiens propulsé par des agents IA, développé en 6 heures.</p>
+                </a>
+
+                <a href="#arduino" class="project-link">
+                    <h4>Arduino: Servomoteur contrôlé par joystick</h4>
+                    <p>Petit montage électronique pour contrôler l'angle et la vitesse d'un servomoteur.</p>
                 </a>
 
                 <a href="#maquette" class="project-link">
@@ -420,9 +443,25 @@
             </div>
         </div>
 
+        <!-- PROJET : ARDUINO -->
+        <div class="card project" id="arduino">
+            <span class="project-tab">Projet 3</span>
+            <h3>Projet Arduino: Contrôle d'un servomoteur par joystick</h3>
+            <p>Un joystick contrôle l'angle du servomoteur, de 0° à 180°, ainsi que sa vitesse de rotation. Code et câblage appris en environ 1 heure.</p>
+
+            <h4>Vidéo de démonstration</h4>
+            <iframe class="video-short" src="https://www.youtube.com/embed/fcSAsbh_U4w" allowfullscreen></iframe>
+
+            <h4>Compétences techniques apprises lors du projet: Arduino</h4>
+            <ul>
+                <li>Programmation Arduino: lire les valeurs du joystick et les convertir en mouvement</li>
+                <li>Câblage d'un joystick et d'un servomoteur sur une plaque d'essai</li>
+            </ul>
+        </div>
+
         <!-- PROJET : MAQUETTE -->
         <div class="card project" id="maquette">
-            <span class="project-tab">Projet 3</span>
+            <span class="project-tab">Projet 4</span>
             <h3>Maquette de la Maison Farnsworth de Mies Van Der Rohe</h3>
 
             <div class="grid-3">
@@ -469,6 +508,15 @@
             "Projet 1": "Project 1",
             "Projet 2": "Project 2",
             "Projet 3": "Project 3",
+            "Projet 4": "Project 4",
+
+            "Arduino: Servomoteur contrôlé par joystick": "Arduino: Joystick-Controlled Servo",
+            "Petit montage électronique pour contrôler l'angle et la vitesse d'un servomoteur.": "Small electronics build to control the angle and speed of a servo motor.",
+            "Projet Arduino: Contrôle d'un servomoteur par joystick": "Arduino Project: Controlling a Servo Motor with a Joystick",
+            "Un joystick contrôle l'angle du servomoteur, de 0° à 180°, ainsi que sa vitesse de rotation. Code et câblage appris en environ 1 heure.": "A joystick controls the servo motor's angle, from 0° to 180°, as well as its rotation speed. Code and wiring learned in about 1 hour.",
+            "Compétences techniques apprises lors du projet: Arduino": "Technical Skills Learned During the Project: Arduino",
+            "Programmation Arduino: lire les valeurs du joystick et les convertir en mouvement": "Arduino programming: reading joystick values and converting them into movement",
+            "Câblage d'un joystick et d'un servomoteur sur une plaque d'essai": "Wiring a joystick and a servo motor on a breadboard",
 
             "Hackathon Investech: Recherche de FPI par agents IA": "Investech Hackathon: AI-Agent REIT Research",
             "Outil d'analyse de fonds immobiliers canadiens propulsé par des agents IA, développé en 6 heures.": "AI-agent-powered tool for analyzing Canadian real estate funds, built in 6 hours.",
